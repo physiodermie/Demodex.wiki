@@ -24,7 +24,7 @@ Làn da của bạn sẽ bị kích ứng với một số loại mỹ phẩm/ t
 Có thể nhiều chị em chưa biết, bệnh ghẻ do Demodex (bệnh xà mâu) là một trong những bệnh da thường xảy ra trên chó, chó phát bệnh khi hệ thống miễn dịch của cơ thể suy yếu. Do đó, hãy cân nhắc về việc nhận nuôi hoặc đang nuôi dưỡng thú cưng nhé. Trường hợp ngược lại, hãy chăm sóc cả bạn và thú cưng thật tốt, nhưng quá trình điều trị sẽ khó khăn hơn.
 Hiện nay, có rất nhiều hãng quảng cáo có thể điều trị Demodex nhanh chóng tuy nhiên khách quan mà nói chữa Demodex cần kiên nhẫn bởi Demodex hoành hành là do hệ miễn dịch của da bạn yếu, da yếu nên vi khuẩn mới có thể xâm nhập! Đối với viêm da Demodex: dục tốc bất đạt!
 
-[chữa demodex tại nhà](https://medium.com/@physiodermievn/h%E1%BB%8Dc-c%C3%A1ch-t%E1%BB%B1-ch%E1%BB%AFa-demodex-t%E1%BA%A1i-nh%C3%A0-t%E1%BA%A1i-sao-kh%C3%B4ng-physiodermie-37f7457fb69b)
+[**Tham khảo cách chữa demodex tại nhà đơn giãn và hiệu quả**](https://medium.com/@physiodermievn/h%E1%BB%8Dc-c%C3%A1ch-t%E1%BB%B1-ch%E1%BB%AFa-demodex-t%E1%BA%A1i-nh%C3%A0-t%E1%BA%A1i-sao-kh%C3%B4ng-physiodermie-37f7457fb69b)
 
 Có nhiều quan niệm khác nhau về chữa Demodex. Có quan điểm "Bị Demodex thì tập trung tiêu diệt Demodex". Lại có "Tập trung nuôi da để da khỏe, da khỏe thì Demodex không có "đất dụng võ"". Cùng Physiodermie phân tích ưu nhược điểm của 2 quan điểm trên:'
 
@@ -54,5 +54,5 @@ Với bộ đôi sản phẩm ngày và đêm điều trị Demodex kết hợp 
 Hãy liên hệ với mỹ phẩm Methode Physiodermie VN, để được tư vấn thêm về sản phẩm và lộ trình điều trị phù hợp và hiệu quả nhất nhé.
 
 
-Địa chỉ: Lầu 2, Cantavil Hoàn Cầu, số 600A Điện Biên Phủ, P.22, Q. Bình Thạnh, TP.HCM
-Hotline: (028) 3516 3751 hoặc 0918 933 997
+**Địa chỉ: Lầu 2, Cantavil Hoàn Cầu, số 600A Điện Biên Phủ, P.22, Q. Bình Thạnh, TP.HCM**
+**Hotline: (028) 3516 3751 hoặc 0918 933 997**
